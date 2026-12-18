@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="screenshotclipboard"
+version="1.0"
+displayName="Screenshot Clipboard"
+description='''Automatically copies new F2 screenshots to the clipboard.'''
